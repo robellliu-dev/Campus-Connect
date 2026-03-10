@@ -150,3 +150,10 @@ Why Apache-2.0:
 - `@ammaarrahmed` (Founder and Primary Maintainer)
 
 If you want to help maintain the project, open a governance proposal issue.
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-10
